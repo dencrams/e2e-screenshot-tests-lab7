@@ -5,6 +5,7 @@ module.exports = defineConfig({
   testDir: './tests',
 
   reporter: 'html',
+  
 
   use: {
     baseURL: 'http://localhost:3000',
